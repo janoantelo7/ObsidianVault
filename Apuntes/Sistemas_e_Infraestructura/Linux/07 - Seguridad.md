@@ -10,11 +10,15 @@ Unha zona de rede define o nivel de confianza da conexión de rede. Eso é unha 
 ### Crear zonas
 Podemos definir as nosas zonas personalizadas co seguinte comando. É importante saber que para que a zona se aplique debemos facer ese cambio permanente.
 ```bash
-firewall-cmd --permanent --new-zone=nombre-de-zona
+firewall-cmd --permanent --new-zone=<nombre_zona>
 ```
 
 Unha vez creada a zona personalizada podemos filtrar o tráfico de distintas maneiras.
 - Engadir a interfaz á zona: Cando queremos que todo o tráfico que entre por esa interfaz se lle apliquen as reglas da zona.
 - Engadir a IP específica: Esto sirvenos para permitir que unha IP concreta teña acceso aos servicios de unha zona.
+## Añadir puerto a zona
+```bash
+firewall-cmd --add-port=<puerto> --zone=<nombre_zona> --permanent
+```
 
 ver: https://firewalld.org/documentation/man-pages/firewall-cmd.html 

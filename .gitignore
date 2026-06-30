@@ -4,6 +4,8 @@ Inbox/
 
 # archivos de cache e estado da interfaz de Obsidian
 .obsidian/workspace.json
+.obsidian/workspaces.json
 .obsidian/graph.json
 .obsidian/cache/
 .obsidian/indexedDB/
+.obsidian/plugins/
