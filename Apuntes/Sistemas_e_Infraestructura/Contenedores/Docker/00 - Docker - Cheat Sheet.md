@@ -328,5 +328,3 @@ Listar os servicios en un stack.
 ```bash
 docker stack services
 ```
-# Webgrafía
-[GitHub - adrianlois/Docker-CheatSheet: Docker Cheat Sheet - Guía Referencia de Comandos Docker](https://github.com/adrianlois/Docker-CheatSheet)
