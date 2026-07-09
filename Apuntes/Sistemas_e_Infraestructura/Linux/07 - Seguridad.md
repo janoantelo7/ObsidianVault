@@ -21,4 +21,8 @@ Unha vez creada a zona personalizada podemos filtrar o tráfico de distintas man
 firewall-cmd --add-port=<puerto> --zone=<nombre_zona> --permanent
 ```
 
+## Añadir IP a zona
+```bash
+firewall-cmd --add-source=<ip_ou_ip_range> --zone=<nombre_zona> --permanent
+```
 ver: https://firewalld.org/documentation/man-pages/firewall-cmd.html 
