@@ -105,12 +105,12 @@ rsync -av --delete --exclude '.git' /ruta/origen/ /ruta/destino/
 
 Ao utilizar o `exclude` rsync ignora a carpeta `.git` tanto en destino como en origen. Esto podese utilizar tantas veces sexa necesario e tanto con ficheros como con carpetas.
 # WSL
-## Instalar en un path alternativo
+## Instalar WSL
 Podemos instalar a distribución de WSL que queiramos en Windows ejecutando o seguinte comando:
 ```powershell
 wsl.exe --install --distribution [NOMBRE_DISTRO]
 ```
-
+## Instalar en un path alternativo
 Se queremos que a distribución se instale en outro disco podemos facelo co seguinte comando: 
 ```powershell
 wsl --install --distribution Ubuntu --location d:/wsl/ubuntu/
