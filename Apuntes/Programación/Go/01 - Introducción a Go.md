@@ -1,3 +1,7 @@
+---
+tags:
+  - golang
+---
 # Instalación
 Para instalar Go debemos acceder á seguinte web que nos explica os pasos necesarios dependendo do noso sistema operativo: [Download and install - The Go Programming Language](https://go.dev/doc/install).
 
